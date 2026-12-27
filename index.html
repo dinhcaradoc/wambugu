@@ -1,138 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Alex Wambugu — independent product builder exploring open, interoperable digital systems.">
-  <title>Alex Wambugu | Builder & Product Lead</title>
-  <style>
-    :root {
-      --bg: #f7f7f4; --ink: #17211d; --muted: #66716b;
-      --line: #dce2dc; --accent: #176b50; --card: #fff;
-      --width: 900px;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; background: var(--bg); color: var(--ink);
-      font: 16px/1.65 system-ui, -apple-system, Segoe UI, sans-serif;
-    }
-    main { width: min(var(--width), calc(100% - 40px)); margin: 0 auto; }
-    header { padding: 76px 0 48px; border-bottom: 1px solid var(--line); }
-    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 700;
-      letter-spacing: .12em; text-transform: uppercase; }
-    h1 { margin: 12px 0; font-size: clamp(2.5rem, 7vw, 4.5rem);
-      line-height: 1.05; letter-spacing: -.055em; }
-    .intro { max-width: 680px; color: var(--muted); font-size: 1.15rem; }
-    nav { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 26px; }
-    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 4px; }
-    section { padding: 38px 0; border-bottom: 1px solid var(--line); }
-    h2 { margin: 0 0 18px; font-size: 1.25rem; letter-spacing: -.02em; }
-    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    article { background: var(--card); border: 1px solid var(--line);
-      border-radius: 12px; padding: 19px; }
-    article h3 { margin: 0 0 6px; font-size: 1.05rem; }
-    article p { margin: 0 0 12px; color: var(--muted); font-size: .94rem; }
-    .tag { color: var(--accent); font-size: .76rem; font-weight: 650; }
-    .skills { color: var(--muted); }
-    footer { padding: 28px 0 50px; color: var(--muted); font-size: .9rem; }
-    @media (max-width: 620px) {
-      header { padding-top: 52px; }
-      .projects { grid-template-columns: 1fr; }
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <header>
-      <div class="eyebrow">Independent builder · Nairobi, Kenya</div>
-      <h1>Alex Wambugu</h1>
-      <p class="intro">
-        I work across business, technology and operations to turn complex
-        problems into practical digital solutions. My current focus is on
-        open, interoperable systems that strengthen agency and participation
-        in fragmented economies.
-      </p>
-      <nav aria-label="Contact and profiles">
-        <a href="mailto:Kwambugualex@gmail.com">Email</a>
-        <a href="https://github.com/dinhcaradoc" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://linkedin.com/in/alex-kinyua/" target="_blank" rel="noreferrer">LinkedIn</a>
-      </nav>
-    </header>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alex Wambugu: civic interoperability builder</title>
+<meta name="claude:search" content="Portfolio of Alex Wambugu, a Nairobi builder working on open interoperability for USSD, SMS and WhatsApp. It presents the Z project, prototypes, recognition and background on one page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f0f3f1;--ink:#122b26;--soft:#4b635d;--line:#b9cbc5;--card:#fff;--acc:#9a3f0b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1d1a;--ink:#e5efec;--soft:#a5bcb5;--line:#2d463f;--card:#162a25;--acc:#ffad73}}
+:root[data-theme=dark]{--bg:#0e1d1a;--ink:#e5efec;--soft:#a5bcb5;--line:#2d463f;--card:#162a25;--acc:#ffad73}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 'Public Sans',system-ui,sans-serif}
+main{max-width:52rem;margin:auto;padding:2rem 1.25rem}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15;margin:0 0 .6rem}
+h1{font-size:clamp(2.1rem,6vw,3.5rem);max-width:19ch}h2{font-size:1.7rem}h3{font-size:1.15rem}
+p,ul{max-width:64ch;margin:0 0 1rem}a{color:var(--acc)}.soft{color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem;margin-bottom:3rem}
+section{border-top:2px solid var(--ink);padding-top:1.25rem;margin-top:3rem}
+.phone{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:1rem;margin:1.5rem 0}
+.row{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.row p{margin:0}@media(max-width:36rem){.row{grid-template-columns:1fr;gap:.2rem}}
+</style></head><body><main>
+<nav aria-label="Sections"><a href="#z">Z</a><a href="#work">Work</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<p class="soft">Alex Wambugu, Nairobi</p>
+<h1>Civic infrastructure for places where the connection keeps dropping.</h1>
+<p>I build open, offline-first ways for USSD, SMS and WhatsApp interactions to become records that people control and can check.</p>
+<p><a href="#z">Read about Z</a></p>
 
-    <section>
-      <h2>Current direction</h2>
-      <p>
-        I am exploring how open protocols, reusable digital capabilities and
-        trustworthy AI coordination can help people and small businesses
-        interact across disconnected services while retaining control over
-        their identities, records and decisions.
-      </p>
-      <p>
-        <strong>Z</strong> is the applied environment for this work: a developing
-        ecosystem of products and experiments through which I investigate
-        accessible interfaces, interoperability and economic continuity.
-      </p>
-    </section>
+<section id="z"><h2>Z: an interoperability layer for basic phones</h2>
+<p>Many people arrange services through informal messages that leave no usable record. Z turns those interactions into structured, auditable records without asking everyone to install the same app.</p>
+<div class="phone"><h3>An illustrative scenario</h3>
+<p>A parent with a feature phone receives a school notice by SMS and confirms it through a USSD menu. The school gets a clear record of the reply. The parent keeps a reference they can quote later.</p></div>
+<h3>How a message becomes a record</h3>
+<ol><li>A message arrives by USSD, SMS or WhatsApp</li><li>Its intent is interpreted</li><li>Fixed rules check identity and permission</li><li>A structured record is saved, with a reference for the user</li></ol>
+<div class="row"><h3>AI reads intent</h3><p>Lightweight AI is used only to work out what a person means.</p></div>
+<div class="row"><h3>Rules decide</h3><p>Permissions, identity and record integrity follow deterministic, auditable rules.</p></div>
+<div class="row"><h3>Open by design</h3><p>The Fellowship proposal releases specifications and adapters under an open licence, separate from commercial Z services.</p></div>
+<div class="row"><h3>Where it stands</h3><p>Working prototype, with no verified live users or revenue yet. Built so far: USSD routing with ussd-builder, Node.js and Redis sessions, and mobility, housing and retail platforms.</p></div>
+<h3 style="margin-top:2rem">Twelve-month plan</h3>
+<ol><li>Open specification and threat model</li><li>USSD, SMS and WhatsApp adapters with test tools</li><li>Community pilots under varied connectivity</li><li>Documentation, deployment templates and evaluation</li></ol></section>
 
-    <section>
-      <h2>Selected work</h2>
-      <div class="projects">
-        <article>
-          <h3>Z / Street Z</h3>
-          <p>An exploration of a consistent, channel-independent interaction layer connecting people to digital capabilities.</p>
-          <div class="tag">Interoperability · AI · USSD</div>
-          <!-- Add public project, demo or repository URL here. -->
-        </article>
-        <article>
-          <h3>Mtaa Mall</h3>
-          <p>A social-commerce initiative helping small businesses establish a credible digital presence and engage customers.</p>
-          <div class="tag">Product development · SME commerce</div>
-          <!-- Add public project, demo or repository URL here. -->
-        </article>
-        <article>
-          <h3>NauliPay</h3>
-          <p>A USSD-oriented transport payment concept designed to make fare collection more accessible across mobility services.</p>
-          <div class="tag">USSD · Payments · Mobility</div>
-          <!-- Add public project, demo or repository URL here. -->
-        </article>
-        <article>
-          <h3>GrowthPulse</h3>
-          <p>An AI-enabled SME engagement concept using customer feedback to inform business growth.</p>
-          <div class="tag">AI · SME insights · Hackathon winner</div>
-          <!-- Add public project, demo or repository URL here. -->
-        </article>
-        <article>
-          <h3>Zen-Pay</h3>
-          <p>A multichannel invoicing and payment-tracking concept for small businesses.</p>
-          <div class="tag">Billing · Payments · Conversational interfaces</div>
-          <!-- Add public project, demo or repository URL here. -->
-        </article>
-        <article>
-          <h3>M-mail</h3>
-          <p>A mobile-first document-management concept focused on access, organisation and traceability.</p>
-          <div class="tag">Document workflows · Digital records</div>
-          <!-- Add public project, demo or repository URL here. -->
-        </article>
-      </div>
-    </section>
+<section id="work"><h2>Selected work</h2>
+<div class="row"><h3>NauliPay</h3><p>Public transport payments. Our team won first place at NCBA’s LOOP.DEV Hackathon 2026 with a mobile app and NFC wearables, including an offline payment experience. I developed the conversational layer, which covers a USSD flow simulator, an M-Pesa (Daraja) payment layer and conductor validation tokens.</p></div>
+<div class="row"><h3>Digibox</h3><p>Prototype for institutional publishing and document circulation. <a href="https://digibox-chapisha.up.railway.app/">Open Digibox</a></p></div>
+<div class="row"><h3>GrowthPulse</h3><p>Customer engagement engine for small businesses. First place, Africa’s Talking hackathon.</p></div>
+<div class="row"><h3>Mtaa Mall</h3><p>Social commerce for small businesses, pitched at Atlassian Community Nairobi Startup Demo Night, October 2026.</p></div></section>
 
-    <section>
-      <h2>Practice & background</h2>
-      <p>
-        My approach combines product discovery and iterative software
-        development with a foundation in analytical chemistry, quality
-        assurance, validation, documentation and process improvement.
-      </p>
-      <p class="skills">
-        Areas of practice: product design · systems thinking · APIs and
-        integrations · AI-enabled workflows · MCP exploration · USSD and
-        conversational interfaces · quality and process systems.
-      </p>
-    </section>
+<section id="background"><h2>Background</h2>
+<p>My work in pharmaceutical quality assurance and pharmacovigilance covers GMP reports, cleaning validation and audit corrective actions. It is why I design for audit trails and plan for failure.</p>
+<ul><li>First place with NauliPay (team Nairobytes), NCBA Group’s LOOP DFS hackathon, August 2026</li>
+<li>Founders Factory Africa Founder Academy, 2023 to 2024</li>
+</ul>
+<h3>Credentials</h3>
+<ul><li><a href="https://www.credly.com/badges/0c5f801f-7408-4564-b5fa-1e7d44b85c50">Craft Precise Prompts for AI Models</a>, IBM, April 2026</li>
+<li><a href="https://www.credly.com/badges/c54233fe-aec9-46f1-89ee-542a2b87e084">Artificial Intelligence Fundamentals</a>, IBM, April 2025</li>
+<li>Software Programming, Moringa School, September 2020</li></ul></section>
 
-    <footer>
-      © <span id="year">2026</span> Alex Wambugu · Nairobi, Kenya
-    </footer>
-  </main>
-</body>
-</html>
+<section id="contact"><h2>Work with me</h2>
+<p>I want to hear from community organisations, schools, cooperatives and health networks willing to test open messaging workflows.</p>
+<p><a href="mailto:Kwambugualex@gmail.com">Email</a>, <a href="https://github.com/dinhcaradoc">GitHub</a> or <a href="https://linkedin.com/in/alex-kinyua/">LinkedIn</a></p></section>
+</main></body></html>
